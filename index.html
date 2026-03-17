@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eclipse SMP</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-bolt"></i>
+                <span>RomboDiTonnoIndustrys</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">🏠 Home</a></li>
+                <li><a href="#services" class="nav-link">💰 Bundles</a></li>
+                <li><a href="#portfolio" class="nav-link">🔴 Publicità</a></li>
+                <li><a href="#team" class="nav-link">👥 Staff</a></li>
+                <li><a href="#contact" class="nav-link">📞 Contatti</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero">
+        <div class="stars"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="word">Benvenuto/a</span>
+                    <span class="word">su</span>
+                    <span class="word">ECLIPSE SMP</span>
+                </h1>
+                <p class="hero-subtitle">Il Miglior Server SMP Di Minecraft Italia!</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollTo('services')">Scopri di più</button>
+                    <button class="btn btn-secondary" onclick="scrollTo('contact')">Contattaci</button>
+                </div>
+            </div>
+            <div class="hero-animation">
+                <div class="animated-box"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>↓ Scorri ↓</span>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section id="services" class="services">
+        <div class="section-header">
+            <h2>ACQUISTA UN BUNDLE</h2>
+            <p>E SUPPORTA LE DIFFICOLTA DI LUCA!</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card" data-tilt>
+                <div class="service-icon">💻</div>
+                <h3>HACKER</h3>
+                <p>ACQUISTA ORA IL BUNDLE HACKER!</p>
+                <div class="service-hover">
+                    <button class="btn-small">Acquista</button>
+                </div>
+            </div>
+            <div class="service-card" data-tilt>
+                <div class="service-icon">🎨</div>
+                <h3>PITTORE A MONOCOLORE</h3>
+                <p>ACQUISTA ORA IL BUNDLE PITTORE A MONOCOLORE!</p>
+                <div class="service-hover">
+                    <button class="btn-small">Acquista</button>
+                </div>
+            </div>
+            <div class="service-card" data-tilt>
+                <div class="service-icon">📱</div>
+                <h3>TELEFONINO IN MANO</h3>
+                <p>ACQUISTA ORA IL BUNDLE TELEFONINO IN MANO!</p>
+                <div class="service-hover">
+                    <button class="btn-small">Acquista</button>
+                </div>
+            </div>
+            <div class="service-card" data-tilt>
+                <div class="service-icon">⚡</div>
+                <h3>FLASH</h3>
+                <p>ACQUISTA ORA IL BUNDLE FLASH!</p>
+                <div class="service-hover">
+                    <button class="btn-small">Acquista</button>
+                </div>
+            </div>
+            <div class="service-card" data-tilt>
+                <div class="service-icon">🔐</div>
+                <h3>PRIVACYSFRFR</h3>
+                <p>ACQUISTA ORA IL BUNDLE PRIVACYSFRFR!</p>
+                <div class="service-hover">
+                    <button class="btn-small">Acquista</button>
+                </div>
+            </div>
+            <div class="service-card" data-tilt>
+                <div class="service-icon">📊</div>
+                <h3>SCUOLA</h3>
+                <p>ACQUISTA ORA IL BUNDLE SCUOLA!</p>
+                <div class="service-hover">
+                    <button class="btn-small">Acquista</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO SECTION ==================== -->
+    <section id="portfolio" class="portfolio">
+        <div class="section-header">
+            <h2>Le Nostre Piattaforme</h2>
+            <p>La Popolarità Fa Sempre La Differenza</p>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <img src="https://images.unsplash.com/photo-1460925895917-adf4e565db18?w=500&h=500&fit=crop" alt="Progetto 1">
+                <div class="portfolio-overlay">
+                    <h3>Twitch</h3>
+                    <p>La Miglior Piattafroma fin ora!</p>
+                </div>
+            </div>
+            <div class="portfolio-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=500&fit=crop" alt="Progetto 2">
+                <div class="portfolio-overlay">
+                    <h3>NELLA TUA SCUOLA!</h3>
+                    <p>Si veniamo nelle vostre scuole a fare pubblicità</p>
+                </div>
+            </div>
+            <div class="portfolio-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&h=500&fit=crop" alt="Progetto 3">
+                <div class="portfolio-overlay">
+                    <h3>Hacker</h3>
+                    <p>Si, Hackeriamo i vostri PC e Vi Facciamo Entrare Nel Server Senza Farvi Accorgere</p>
+                </div>
+            </div>
+            <div class="portfolio-item" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?w=500&h=500&fit=crop" alt="Progetto 4">
+                <div class="portfolio-overlay">
+                    <h3>NETFLIX!!!!</h3>
+                    <p>GUARDA ORA IL NOSTRO FILM SMP SU NETFLIX!!</p>
+                </div>
+            </div>
+            <div class="portfolio-item" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=500&h=500&fit=crop" alt="Progetto 5">
+                <div class="portfolio-overlay">
+                    <h3>Vari Dispositivi</h3>
+                    <p>App fitness con AI trainer integrato</p>
+                </div>
+            </div>
+            <div class="portfolio-item" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                <img src="https://images.unsplash.com/photo-1522071820081-a8bdcf112f47?w=500&h=500&fit=crop" alt="Progetto 6">
+                <div class="portfolio-overlay">
+                    <h3>Boh non ho idea perché lo abbia messo</h3>
+                    <p>IL NOSTRO SITOO!!!!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TEAM SECTION ==================== -->
+    <section id="team" class="team">
+        <div class="section-header">
+            <h2>Il Nostro Staff</h2>
+            <p>Professionisti "appassionati" e "innovativi" cit</p>
+        </div>
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="https://i.pravatar.cc/300?img=1" alt="Team Member">
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>ShadowEddyx12</h3>
+                <p class="role">Founder</p>
+                <p class="bio">Visione creativa e strategia di marketing</p>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="https://i.pravatar.cc/300?img=2" alt="Team Member">
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Romboditonno</h3>
+                <p class="role">Owner & Lead Developer</p>
+                <p class="bio">Full-stack developer con 10+ anni esperienza</p>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="https://i.pravatar.cc/300?img=3" alt="Team Member">
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Luca UHH</h3>
+                <p class="role">Cazzaro Senior</p>
+                <p class="bio">non fa nulla</p>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="https://i.pravatar.cc/300?img=4" alt="Team Member">
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Antò</h3>
+                <p class="role">Sconosciuto</p>
+                <p class="bio">Bedrok Player e Builder</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STATS SECTION ==================== -->
+    <section class="stats">
+        <div class="stat-item">
+            <h3 class="stat-number" data-target="4">0</h3>
+            <p>Membri Dello Staff</p>
+        </div>
+        <div class="stat-item">
+            <h3 class="stat-number" data-target="150">0</h3>
+            <p>Clienti Soddisfatti</p>
+        </div>
+        <div class="stat-item">
+            <h3 class="stat-number" data-target="11">0</h3>
+            <p>Anni di Esperienza</p>
+        </div>
+        <div class="stat-item">
+            <h3 class="stat-number" data-target="99,99">0</h3>
+            <p>Tasso di Soddisfazione %</p>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <h2>Contattaci</h2>
+            <p>Hai Difficoltà? Scrivici un messaggio!</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Locazione</h4>
+                        <p>Via Del Non Esiste Perche<br>Non Ne Abbiamo Una</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Telefono</h4>
+                        <p>+39 191 191 1991</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>gayfrhaha@nonesiste.noncom</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Orari</h4>
+                        <p>Lun-Lun: 00:00 - 00:00<br>Mai Chiuso</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Il tuo nome" required>
+                <input type="email" placeholder="Il tuo email" required>
+                <input type="text" placeholder="Oggetto" required>
+                <textarea placeholder="Il tuo messaggio" rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary">Invia Messaggio</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>romboditonnoindustrys</h4>
+                <p>Miglior Server SMP</p>
+            </div>
+            <div class="footer-section">
+                <h4>Link Veloci</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Bundles</a></li>
+                    <li><a href="#portfolio">Publicità</a></li>
+                    <li><a href="#team">Staff</a></li>
+                    <li><a href="https://memeguardian.netsons.org" target="_blank">memeguardian</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Seguici</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 romboditonnoindustrys. Tutti i diritti riservati. | Made with my hands by romboditonnoindustrys</p>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL ==================== -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <h2 id="modalTitle">Titolo</h2>
+            <p id="modalText">Testo del modal</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
